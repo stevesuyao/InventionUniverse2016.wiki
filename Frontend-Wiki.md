@@ -90,15 +90,13 @@ data = {
 
 More about JSON: http://www.w3schools.com/json/
 
-## APP main js: app.js
+## app.js
 
-###Usage 
+###root class 
 
 Create new instance of App Class:   var app = new App(appConfig);
 
-###Reference
-
-Classes list: 
+###Classes list:
 
 App()
 
@@ -141,6 +139,10 @@ VideoSlider()
 BioPage()
 
 SkillPage()
+
+### References:
+
+## 3rd Party js libs
 
 
 
