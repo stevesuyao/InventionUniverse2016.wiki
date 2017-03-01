@@ -90,53 +90,58 @@ data = {
 
 More about JSON: http://www.w3schools.com/json/
 
-## APP js library: IU.JS
+## APP main js: app.js
 
 ###Usage 
 
-1. Create new instance of App Class:   var app = new IU.App();
+Create new instance of App Class:   var app = new App(appConfig);
 
 ###Reference
 
-Constructor
+Classes list: 
 
 App()
 
-##Properties
-.user
+Menu()
 
-.header
+ScreenFront()
 
-.galaxies
+ScreenDirection()
 
-.systems
+Screennavigting()
 
-.planets
+ScreenStarCreation()
 
-.message
+ScreenStarSharing()
+
+ScreenPlanet()
+
+ScreenMessage()
+
+ScreenTravelspace()
+
+ScreenProjectForm()
+
+Nebulae()
+
+TileMap()
+
+SystemMap()
+
+GalaxyMap()
+
+MiniMap()
+
+PlanetInfoPage()
+
+Slider()
+
+VideoSlider()
+
+BioPage()
+
+SkillPage()
 
 
-##Methods
-.init(dom1,dom2,dom3,dom4)
 
-.login()
 
-.signup()
-
-.logout()
-
-.getGalaxies(callback)
-
-.drawGalaxies()
-
-.getSystems(id)
-
-.drawSystems()
-
-.drawUniverseBackground(domClass)
-
-.addPlanet()
-
-.eidtPlanet()
-
-.leaveSystem()
