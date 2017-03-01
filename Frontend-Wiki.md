@@ -96,7 +96,7 @@ More about JSON: http://www.w3schools.com/json/
 
 Create new instance of App Class:   var app = new App(appConfig);
 
-###Classes list:
+###Classes list
 
 App()
 
@@ -140,7 +140,7 @@ BioPage()
 
 SkillPage()
 
-### References:
+### References
 
 ## 3rd Party js libs
 
