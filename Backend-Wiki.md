@@ -57,7 +57,7 @@ Controller Folder: Define app controllers extend the **AppController** calss whi
 
 _learning materials: http://book.cakephp.org/2.0/en/controllers.html_
 
-View Folder: We will not use this to build our front-end page.
+View Folder: We will not use this to build our front-end page. Instead, please read Frontend Wiki page.
 
 
 
@@ -65,7 +65,33 @@ View Folder: We will not use this to build our front-end page.
 
 Please read https://github.com/hantsy/angularjs-cakephp-sample/wiki/2-rest-api
 
-## API List
+## Rest API List
 
-1. 
+### api base url: http://localhost:8080/cake
 
+### Rest list:
+
+                LOGIN: '/users/login.json',
+                SIGNUP: '/users/add.json',
+                LOGOUT: '/users/logout.json',
+                GALAXIES: '/galaxies.json',
+                QUADRANTS:'/quadrants.json',
+                SYSTEMS: '/systems/systemslist/',
+                ALLSYSTEMS: '/systems.json',
+                PLANETS:'/planets/planetslist/',
+                ADDPLANETS:'/planets/add.json',
+                EDITPLANET:'/planets/edit/',
+                GETPROFILE:'/profiles/get/',
+                EDITPROFILE:'/profiles/edit/',
+                GETSKILLS:'/skills/skillslist/',
+                GETVIDEOS:'/videos/videoslist/',
+                ADDVIDEO:'/videos/add.json',
+                GETVIDEO: '/videos/get/',
+                DELVIDEO:'/videos/delete/',
+                EDITVIDEO: '/videos/edit/',
+                GETROCKETS:'/rockets/rocketslist/',
+                ADDROCKET:'/rockets/add.json',
+                DELROCKET:'/rockets/delete/',
+                GETHOTROCKET:'/rockets/gethottest.json',
+                ADDSKILL:'/skills/add.json',
+                DELSKILL:'/skills/delete/',
